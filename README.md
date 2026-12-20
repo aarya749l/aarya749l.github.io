@@ -23,7 +23,7 @@ then go to `http://localhost:8000`.
 - `index.html`: the content
 - `style.css`: how it looks
 - `script.js`: small touches like the fade-in and the highlighted menu link
-- `profile.jpg` and `resume.pdf`: my photo and my resume
+- `photo.jpg` and `resume.pdf`: my photo and my resume
 
 ## Say hi
 
